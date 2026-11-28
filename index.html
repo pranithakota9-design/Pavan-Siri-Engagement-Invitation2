@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavan Kumar & Siri Chandana | Engagement</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:wght@400;600&family=Noto+Serif+Telugu:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="music2.mpeg" type="audio/mpeg">
+    </audio>
+
+    <!-- Opening Screen -->
+    <section id="welcome" class="welcome">
+        <div class="welcome-content">
+            <p class="small-title">॥ శ్రీ గణేశాయ నమః ॥</p>
+
+            <div class="ornament">❀ ❁ ❀</div>
+
+            <h1>You're Invited</h1>
+            <p class="welcome-text">To celebrate the beautiful beginning of</p>
+
+            <h2>Pavan Kumar Kota</h2>
+            <span class="and">&</span>
+            <h2>Siri Chandana Nyatani</h2>
+
+            <p class="date">10 • 12 • 2026</p>
+
+            <button onclick="openInvitation()">
+                OPEN INVITATION
+            </button>
+
+            <p class="bottom-text">A celebration of love and togetherness</p>
+        </div>
+    </section>
+
+
+    <!-- Main Invitation -->
+    <main id="invitation" class="hidden">
+
+        <header class="hero">
+            <p class="ganesha">॥ శ్రీ గణేశాయ నమః ॥</p>
+            <div class="ornament">❀ ❁ ❀</div>
+
+            <p class="intro">With the blessings of our elders</p>
+
+            <h1>Engagement Ceremony</h1>
+
+            <p class="invite-text">
+                We cordially invite you and your family
+                to grace the auspicious occasion of
+            </p>
+
+            <h2>Pavan Kumar Kota</h2>
+            <span class="and">&</span>
+            <h2>Siri Chandana Nyatani</h2>
+
+            <div class="divider">✦ ❀ ✦</div>
+
+            <h3>10 December 2026</h3>
+            <p>Thursday</p>
+
+            <p class="blessing">
+                Your presence and blessings will make
+                our celebration more memorable.
+            </p>
+        </header>
+
+
+        <!-- Countdown -->
+        <section class="section">
+            <h2>Counting the Moments</h2>
+            <div id="countdown" class="countdown"></div>
+        </section>
+
+
+
+
+        <!-- Event Details -->
+        <section class="section event">
+            <h1>The Auspicious Day</h1>
+
+            <div class="detail">
+                <span>❀</span>
+                <h2>Date</h2>
+                <h1>10 December 2026</h1>
+            </div>
+
+            <div class="detail">
+                <span>❀</span>
+                <h2>Time</h2>
+                <h1>10:00 AM</h1>
+            </div>
+
+            <div class="detail">
+                <span>❀</span>
+                <h2>Venue</h2>
+                <h1>The Vistara Hotel & Banquet Hall Kothapet, Hyderabad</h1>
+            </div>
+
+            <a class="map-button"
+               href="https://www.google.com/maps/place/The+Vistara+Banquet+Hall/@17.3677545,78.5358919,17z/data=!4m10!1m2!2m1!1sThe+Vistara+Hotel+%26+banquet+kothapet+hyderabad!3m6!1s0x3bcb9956a9b7479d:0xc6097646daa6d151!8m2!3d17.367757!4d78.5384525!15sCi5UaGUgVmlzdGFyYSBIb3RlbCAmIGJhbnF1ZXQga290aGFwZXQgaHlkZXJhYmFkWjAiLnRoZSB2aXN0YXJhIGhvdGVsICYgYmFucXVldCBrb3RoYXBldCBoeWRlcmFiYWSSAQxiYW5xdWV0X2hhbGyaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjEwTm1WSGRIbGhNamxvVGpKR1JGb3lVbkJpYTFKRVYwUktVMlJyUlJBQuABAPoBBAhUEEQ!16s%2Fg%2F11zh95rqm2?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+               target="_blank">
+                VIEW LOCATION ON MAP
+            </a>
+        </section>
+
+
+        <!-- Closing -->
+        <footer>
+            <div class="ornament">❀ ❁ ❀</div>
+            <h2>Invited By:</h2>
+            <h2>Sri Kota Rukmaiah Garu</h2>
+            <h2>Smt & Sri Kota Gayathri-Gopal</h2>
+            <p>With love and blessings from our families</p>
+            <h3>We look forward to celebrating with you!</h3>
+            <p class="footer-symbol">॥ शुभमस्तु ॥</p>
+        </footer>
+
+        <button id="musicButton" class="music-button"
+                onclick="toggleMusic()">♫ Music On</button>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        const bgMusic = document.getElementById("bgMusic");
+        let musicStopTimer;
+
+        bgMusic.addEventListener("play", () => {
+            clearTimeout(musicStopTimer);
+
+            musicStopTimer = setTimeout(() => {
+                bgMusic.pause();
+                bgMusic.currentTime = 0;
+            }, 20000);
+        });
+
+        bgMusic.addEventListener("pause", () => {
+            clearTimeout(musicStopTimer);
+        });
+    </script>
+</body>
+</html>
